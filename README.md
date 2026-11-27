@@ -48,7 +48,7 @@ The project was built using the following tools and techniques:
 
 9. 👤 Author:
 **Yash Garasiya**  
-* **LinkedIn:** linkedin.com/in/yash-garasiya-9137b2400 
+* **LinkedIn:** (linkedin.com/in/yash-garasiya-9137b2400) 
 * **Email:** yashgarasiya2@gmail.com
 
 10. Screenshort:
