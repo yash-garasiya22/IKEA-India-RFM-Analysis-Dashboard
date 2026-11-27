@@ -1,5 +1,4 @@
 1. 📊 IKEA India Customer Retention & RFM Analysis Dashboard:
-
 An end-to-end data analytics project built for **IKEA India**—a leading retailer of affordable home furniture, functional designs, and modern living ideas. Using **SQL, Python, and Power BI**, this project extracts, cleans, and visualizes customer purchasing behavior, churn trends, and RFM (Recency, Frequency, Monetary) segmentation to help retain high-value shoppers and grow repeat furniture and home-decor orders.
 
 
