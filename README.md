@@ -1,16 +1,16 @@
-1. 📊 IKEA India Customer Retention & RFM Analysis Dashboard:
+ 📊 IKEA India Customer Retention & RFM Analysis Dashboard:
 
-An end-to-end data analytics project built for **IKEA India**—a leading retailer of affordable home furniture, functional designs, and modern living ideas. Using **SQL, Python, and Power BI**, this project extracts, cleans, and visualizes customer purchasing behavior, churn trends, and RFM (Recency, Frequency, Monetary) segmentation to help retain high-value shoppers and grow repeat furniture and home-decor orders.
+1. An end-to-end data analytics project built for **IKEA India**—a leading retailer of affordable home furniture, functional designs, and modern living ideas. Using **SQL, Python, and Power BI**, this project extracts, cleans, and visualizes customer purchasing behavior, churn trends, and RFM (Recency, Frequency, Monetary) segmentation to help retain high-value shoppers and grow repeat furniture and home-decor orders.
 
 
-3. 📝 Project Overview / Purpose:
+2. 📝 Project Overview / Purpose:
 The **IKEA India Customer Retention & RFM Analysis Dashboard** is a 3-page executive report designed to track **$18M in total revenue** across **6K customers** and uncover key drivers behind a **50.9% churn rate**. Starting with raw transactional records extracted via SQL and cleaned in Python, this dashboard connects time-series revenue trends, customer segmentation, and regional performance to help retail and marketing teams retain seasonal home-furnishing shoppers and boost customer lifetime value.
 
 
-4. 🗂️ Dataset Overview & Key Columns:
+3. 🗂️ Dataset Overview & Key Columns:
 The dataset was extracted from IKEA retail transaction records and refined into **805,620 cleaned rows** across **21 columns** covering customer orders, product details, and engineered RFM metrics:
 
-5. Important Columns:
+4. Important Columns:
 * **Transaction & Product Details:** `Invoice`, `StockCode`, `Description`, `Quantity`, `Price`, `Revenue`, `InvoiceDate`, `InvoiceMonth`
 * **Customer & Geographic Info:** `Customer ID`, `Country`
 * **RFM & Retention Features:** `Recency`, `Frequency`, `Monetary`, `R_Score`, `F_Score`, `M_Score`, `Segment`, `IsChurned`
